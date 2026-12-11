@@ -1,6 +1,6 @@
 {
   "folder": "tyto-loop-marker",
-  "title": "TYTO_de's Main Loop Marker",
+  "title": "TYTO's Main Loop Marker",
   "description": "Main display: loop colour fills both beatgrid strips.\nNative grid lines remain above the orange fill.",
   "order": 22
 }

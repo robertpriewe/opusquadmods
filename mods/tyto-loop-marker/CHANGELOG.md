@@ -1,4 +1,4 @@
-# TYTO_de's Main Loop Marker changelog
+# TYTO's Main Loop Marker changelog
 
 ## 1.0 (2026-12-10)
 

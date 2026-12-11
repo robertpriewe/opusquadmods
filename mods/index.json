@@ -32,7 +32,7 @@
     },
     {
       "folder": "tyto-sidescreen",
-      "title": "TYTO_de's Side Screen View",
+      "title": "TYTO's Side Screen View",
       "description": "",
       "order": 20,
       "min_firmware": "R120",
@@ -42,8 +42,8 @@
           "version": "3.7.18",
           "date": "2026-12-10",
           "path": "tyto-sidescreen/versions/3.7.18/tyto-sidescreen.zip",
-          "size": 415183,
-          "sha256": "9f317f7bc85985ec56e636f8ee175a1d5668356a9fc0a4584b15e0b413876e32",
+          "size": 415180,
+          "sha256": "586e1e05f4dd6264dc2f190a1df25a3d5ed2bc92162e2c28855159f963b4cca8",
           "changelog": "- TYTO's 3.7.18 update of the side-screen view.",
           "min_firmware": "R120"
         },
@@ -69,7 +69,7 @@
     },
     {
       "folder": "tyto-loop-marker",
-      "title": "TYTO_de's Main Loop Marker",
+      "title": "TYTO's Main Loop Marker",
       "description": "Main display: loop colour fills both beatgrid strips.\nNative grid lines remain above the orange fill.",
       "order": 22,
       "min_firmware": "R125",
@@ -79,8 +79,8 @@
           "version": "1.0",
           "date": "2026-12-10",
           "path": "tyto-loop-marker/versions/1.0/tyto-loop-marker.zip",
-          "size": 78086,
-          "sha256": "c9411d6b8e2c422ce208dab6108cc28dc9cd546b49ad41660727c1e1a4351412",
+          "size": 78083,
+          "sha256": "c1afd6ed1de0289fa4e83b5eee3a404008e152d233f3fef2c803c9268cee48a3",
           "changelog": "- The loop colour fills both beat-grid strips on the main display.\n- Native grid lines, cues and the playhead stay on top.",
           "min_firmware": "R125"
         }
@@ -88,7 +88,7 @@
     },
     {
       "folder": "deck-highlight",
-      "title": "TYTO_de's Deck Highlight",
+      "title": "TYTO's Deck Highlight",
       "description": "Highlights active Decks around the decks.\\nColor is based on the Deck color.\\nCan dim non active decks.",
       "order": 23,
       "min_firmware": "R125",
@@ -98,8 +98,8 @@
           "version": "1.10",
           "date": "2026-12-10",
           "path": "deck-highlight/versions/1.10/deck-highlight.zip",
-          "size": 13729,
-          "sha256": "d8af8be26f3169eff38d78ed592a3193a64fedfc9ef482901482f280aa9e52ed",
+          "size": 13726,
+          "sha256": "227fbd1fc1ed2157ec71c6aa550c47708c5a21b9d0c6d5fdf249ad513b6dde0a",
           "changelog": "- Works together with Light Mode and other mods that draw on the main waveform.\n- Inactive waveform brightness can be set from 20 to 100%.\n- The deck rectangles can be hidden separately.",
           "min_firmware": "R125"
         },
