@@ -94,6 +94,7 @@ Install them with the OQ Mods Patcher, then switch them on and configure them in
 - **4-Deck Waveforms** — four full-height native waveform lanes, in mixer order (3 / 1 / 2 / 4) or deck order (1 / 2 / 3 / 4), with smoothing modes (Native Height 30 is the default and recommended) and optional track overviews. The stock 2 DECK and 2/4 DECK layouts remain available.
 - **TYTO's Side Screen View** — CDJ-3000 style side screens with the selected and master deck waveforms, cover art and track information.
 - **TYTO's Deck Highlight** — an outline in the deck colour around the main-screen waveform rows of the selected decks, with adjustable size and transparency. Can dim the big waveforms of the decks that aren't selected.
+- **TYTO's Main Loop Marker** — the loop colour also fills both beat-grid strips of the main-screen waveform, with the grid lines, cues and playhead on top.
 - **Side Screen Browser** — a deck-specific browser on the side displays. Browse USBs, playlists and tracks (with artist, BPM and key) and confirm to load. Beat-loop wheels by default, with deck-button and track-search-button schemes available. Stock Load Lock is required.
 - **Stems** — real-time VOCAL / INST / BASS / DRUMS mutes per deck from pre-made stem files. The channel 3/4 TRIM, HI, MID and LOW knobs set the stem volumes of decks 1/2, and tracks with stems get a STEMS icon in the browser. Based on the AZ-MODS stems engine.
 - **Light Mode** — light interface palettes, including a blue-waveform option, with light loop areas. Also changes TYTO's side-screen waveforms.
@@ -152,7 +153,7 @@ Mods can also be installed by hand: unzip `mods/<mod>/versions/<version>/<mod>.z
 
 ## Credits
 
-- **TYTO** — creator of TYTO's Side Screen View and TYTO's Deck Highlight.
+- **TYTO** — creator of TYTO's Side Screen View, TYTO's Deck Highlight and TYTO's Main Loop Marker.
 - **Kyle Hosman** — creator of the XDJ-AZ Mods project, whose public work provided valuable reference and inspiration. The stems engine is a port of the AZ-MODS stems engine (GPL-3.0); its source is published with each release that includes it.
 - **LycheeAPPF, Tratosca and Sam Leone** — guidance and knowledge shared during development.
 - The OPUS-QUAD community and everyone who tested builds and reported results.

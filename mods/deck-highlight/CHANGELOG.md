@@ -1,5 +1,11 @@
 # TYTO's Deck Highlight changelog
 
+## 1.10 (2026-12-10)
+
+- Works together with Light Mode and other mods that draw on the main waveform.
+- Inactive waveform brightness can be set from 20 to 100%.
+- The deck rectangles can be hidden separately.
+
 ## 1.5 (2026-11-15)
 
 - The outline takes the deck colour live from the deck's indicator lights.

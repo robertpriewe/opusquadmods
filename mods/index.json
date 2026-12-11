@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-11-25",
+  "updated": "2026-12-10",
   "mods": [
     {
       "folder": "four-deck",
@@ -32,12 +32,21 @@
     },
     {
       "folder": "tyto-sidescreen",
-      "title": "TYTO's Side Screen View",
-      "description": "Show the selected deck and master waveforms on each\nside screen, with artwork and track information.\nThe master player uses an orange MASTER PLAYER badge.\nFollows Light Mode and Hide Track Name settings.",
+      "title": "TYTO_de's Side Screen View",
+      "description": "",
       "order": 20,
       "min_firmware": "R120",
-      "latest": "3.7.3",
+      "latest": "3.7.18",
       "versions": [
+        {
+          "version": "3.7.18",
+          "date": "2026-12-10",
+          "path": "tyto-sidescreen/versions/3.7.18/tyto-sidescreen.zip",
+          "size": 415183,
+          "sha256": "9f317f7bc85985ec56e636f8ee175a1d5668356a9fc0a4584b15e0b413876e32",
+          "changelog": "- TYTO's 3.7.18 update of the side-screen view.",
+          "min_firmware": "R120"
+        },
         {
           "version": "3.7.3",
           "date": "2026-11-16",
@@ -59,13 +68,41 @@
       ]
     },
     {
-      "folder": "deck-highlight",
-      "title": "TYTO's Deck Highlight",
-      "description": "Highlights active Decks around the decks.\nColor is based on the Deck color.\nCan dim non active decks.",
-      "order": 23,
-      "min_firmware": "R120",
-      "latest": "1.5",
+      "folder": "tyto-loop-marker",
+      "title": "TYTO_de's Main Loop Marker",
+      "description": "Main display: loop colour fills both beatgrid strips.\nNative grid lines remain above the orange fill.",
+      "order": 22,
+      "min_firmware": "R125",
+      "latest": "1.0",
       "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-10",
+          "path": "tyto-loop-marker/versions/1.0/tyto-loop-marker.zip",
+          "size": 78086,
+          "sha256": "c9411d6b8e2c422ce208dab6108cc28dc9cd546b49ad41660727c1e1a4351412",
+          "changelog": "- The loop colour fills both beat-grid strips on the main display.\n- Native grid lines, cues and the playhead stay on top.",
+          "min_firmware": "R125"
+        }
+      ]
+    },
+    {
+      "folder": "deck-highlight",
+      "title": "TYTO_de's Deck Highlight",
+      "description": "Highlights active Decks around the decks.\\nColor is based on the Deck color.\\nCan dim non active decks.",
+      "order": 23,
+      "min_firmware": "R125",
+      "latest": "1.10",
+      "versions": [
+        {
+          "version": "1.10",
+          "date": "2026-12-10",
+          "path": "deck-highlight/versions/1.10/deck-highlight.zip",
+          "size": 13729,
+          "sha256": "d8af8be26f3169eff38d78ed592a3193a64fedfc9ef482901482f280aa9e52ed",
+          "changelog": "- Works together with Light Mode and other mods that draw on the main waveform.\n- Inactive waveform brightness can be set from 20 to 100%.\n- The deck rectangles can be hidden separately.",
+          "min_firmware": "R125"
+        },
         {
           "version": "1.5",
           "date": "2026-11-15",
